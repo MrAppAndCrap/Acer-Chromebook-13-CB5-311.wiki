@@ -5,7 +5,7 @@ Here you can find some useful information about the Acer-Chromebook-13-CB5-311
 Firstly, the write protect / protection screw location. I was not able to find this anywhere.
 
 You are looking for the "JP10" screw on the motherboard. It is located at the back of the device, slightly to the right as shown in the below images:
-[image]https://imgur.com/a/OqHeUpD[Acer-Chromebook-13-Screw]
 
+https://imgur.com/a/OqHeUpD
 
  
