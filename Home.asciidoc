@@ -7,7 +7,7 @@ Firstly, the write protect / protection screw location. I was not able to find t
 You are looking for the "JP10" screw on the motherboard. It is located at the back of the device, slightly to the right as shown in the below images:
 
 
-Zommed out: https://imgur.com/uyNWzNP
+Zoomed out: https://imgur.com/uyNWzNP (Top right)
 Zommed in: https://imgur.com/a/OqHeUpD
 
  
